@@ -1,0 +1,7 @@
+# Keep your own results out of the public repo
+seen.md
+reports/*
+!reports/.gitkeep
+shortlist.md
+vacancies.md
+.env
